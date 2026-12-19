@@ -2,7 +2,7 @@
 
 Build scripts and install notes for running OpenWrt on the Adtran SDG 854-v6, the router Xplore handed out with its service. Xplore told me to recycle mine. It's a MediaTek MT7622 with 1 GB of RAM, 4 GB of eMMC and two Wi-Fi 6 radios, so I put OpenWrt on it instead.
 
-![854-v6 with the case open](board.jpg)
+<img src="board.jpg" alt="854-v6 with the case open" width="400">
 
 ## Credit
 
