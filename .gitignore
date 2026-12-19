@@ -1,0 +1,10 @@
+# Build output and logs
+out/
+docker-ctx/
+
+# Never commit these: backups and console logs contain this unit's
+# MAC addresses, serial number and calibration data
+*.img
+*.img.gz
+screenlog.0
+*.log
