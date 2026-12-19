@@ -82,7 +82,7 @@ The terminal shows progress only. Full output goes to `out/logs/`. You get:
 
 JP1, a 2x2 right-angle header at the bottom edge of the board, beside the SFP cage. 3.3V, 115200 8N1.
 
-![JP1 pinout](jp1-pinout.jpg)
+<img src="jp1-pinout.jpg" alt="JP1 pinout" width="300">
 
 Confirm GND with a meter first (continuity to the screw beside the header). Connect GND, TX and RX only. Leave 3.3V disconnected.
 
